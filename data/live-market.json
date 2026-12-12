@@ -1,16 +1,16 @@
 {
-  "updatedAt": "2026-12-11",
+  "updatedAt": "2026-12-12",
   "sources": [
     {
       "id": "copper",
       "name": "沪铜",
-      "price": 91570,
+      "price": 91830,
       "real": true
     },
     {
       "id": "aluminum",
       "name": "沪铝",
-      "price": 18920,
+      "price": 18965,
       "real": true
     }
   ]
